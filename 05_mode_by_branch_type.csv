@@ -1,0 +1,17 @@
+branch_type,mode,n,completion_rate,avg_post_test
+Metro,Classroom,782,93,66
+Metro,E-learning,915,77.8,64.4
+Metro,On-the-job / sandbox,46,93.5,69.7
+Metro,Virtual instructor-led,640,83.3,65.7
+Rural,Classroom,740,92.2,66
+Rural,E-learning,848,58.3,63.1
+Rural,On-the-job / sandbox,51,100,70.3
+Rural,Virtual instructor-led,660,73.6,65.4
+Semi-urban,Classroom,982,91.3,66.3
+Semi-urban,E-learning,1021,67.6,64.2
+Semi-urban,On-the-job / sandbox,74,86.5,72.1
+Semi-urban,Virtual instructor-led,765,78.4,65.6
+Urban,Classroom,1002,92.6,66.7
+Urban,E-learning,1176,75.9,65.9
+Urban,On-the-job / sandbox,76,89.5,71.3
+Urban,Virtual instructor-led,799,82.6,65.8

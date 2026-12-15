@@ -1,0 +1,5 @@
+segment,n,pct_of_staff,avg_weighted_gap,avg_must_have_below,cbs_aptitude_mean,legacy_proficiency,pct_non_english,pct_rural_semiurban,avg_age,n_retire_before_switchoff,pct_overconfident,top_gap_skills
+Segment 1,1242,44,5,3.6,64.1,61.7,69.6,37.8,35.7,9,24.2,"cbs_aptitude_score, customer_service_skills, aml_compliance_knowledge"
+Segment 2,529,18.8,14,5.3,50.3,84.1,76.9,47.8,47.5,40,50.2,"process_automation_workflow, cbs_aptitude_score, digital_literacy"
+Segment 3,688,24.4,19.9,5,36,76.6,80.4,70.3,49.6,80,25.2,"cbs_aptitude_score, digital_literacy, ekyc_digital_onboarding"
+Segment 4,361,12.8,27.9,6.1,31.6,72.7,83.1,73.1,48.1,36,20.3,"cbs_aptitude_score, process_automation_workflow, digital_literacy"

@@ -1,0 +1,30 @@
+segment,role,n,pct
+Segment 1,Assistant Branch Manager,68,5.5
+Segment 1,Branch Manager,30,2.4
+Segment 1,Branch Operations Officer (Back-office),60,4.8
+Segment 1,Customer Service Officer,306,24.6
+Segment 1,Loan / Credit Officer,210,16.9
+Segment 1,Relationship Officer (Retail),350,28.2
+Segment 1,Teller / Cashier,135,10.9
+Segment 1,Trainee / Probationary Officer,83,6.7
+Segment 2,Assistant Branch Manager,73,13.8
+Segment 2,Branch Manager,52,9.8
+Segment 2,Branch Operations Officer (Back-office),336,63.5
+Segment 2,Customer Service Officer,10,1.9
+Segment 2,Loan / Credit Officer,33,6.2
+Segment 2,Relationship Officer (Retail),14,2.6
+Segment 2,Teller / Cashier,11,2.1
+Segment 3,Assistant Branch Manager,19,2.8
+Segment 3,Branch Manager,24,3.5
+Segment 3,Branch Operations Officer (Back-office),3,0.4
+Segment 3,Customer Service Officer,216,31.4
+Segment 3,Loan / Credit Officer,32,4.7
+Segment 3,Relationship Officer (Retail),41,6
+Segment 3,Teller / Cashier,353,51.3
+Segment 4,Assistant Branch Manager,33,9.1
+Segment 4,Branch Manager,31,8.6
+Segment 4,Branch Operations Officer (Back-office),238,65.9
+Segment 4,Customer Service Officer,12,3.3
+Segment 4,Loan / Credit Officer,21,5.8
+Segment 4,Relationship Officer (Retail),6,1.7
+Segment 4,Teller / Cashier,20,5.5

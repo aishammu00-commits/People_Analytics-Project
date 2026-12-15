@@ -1,0 +1,12 @@
+step,detail
+Employees: duplicates,80 duplicate rows removed; 8000 unique employees
+Employees: label standardisation,"role, branch type, region, language, gender, education, in-scope flag and 3 date formats unified"
+Scope,3000 Branch Banking staff in scope for reskilling
+Retirement triage,170 in-scope staff retire on/before 2028-05-10
+Requirements,role names unified to 8 roles; '%' signs stripped; rows per role = 11
+Skills,"28 duplicate assessments dropped (latest kept); impossible scores (999, -5, text) set to NA"
+Coverage,"179 in-scope staff NOT assessed ( 6 %) - excluded from clustering, need a catch-up diagnostic"
+Coverage,1 assessed staff dropped (more than 3 skills missing)
+Imputation,remaining missing skill scores filled with the role median (documented assumption)
+Training,106 duplicate records removed; mode labels merged to 4; 'yes/Y/1' unified; Rs./comma stripped from cost; impossible hours/scores -> NA
+Pilot,10 duplicate rows removed; certified unified to 0/1; impossible hours/scores/attempts -> NA. days_to_certify & error rate are blank for people who failed: left as NA on purpose

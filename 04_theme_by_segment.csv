@@ -1,0 +1,57 @@
+segment,theme,n,n_voice,pct_staff_mentioning
+Segment 1,Basic digital skills,91,1094,8.3
+Segment 1,Content not role-relevant,300,1094,27.4
+Segment 1,Cyber / fraud awareness,119,1094,10.9
+Segment 1,Digital sales / products,448,1094,41
+Segment 1,Fear of job loss / change,169,1094,15.4
+Segment 1,Infrastructure / connectivity,175,1094,16
+Segment 1,Language barrier,7,1094,0.6
+Segment 1,Legacy habits / new UI,175,1094,16
+Segment 1,Needs hands-on sandbox,245,1094,22.4
+Segment 1,No time / workload,359,1094,32.8
+Segment 1,Poor communication,285,1094,26.1
+Segment 1,Process automation / MIS,293,1094,26.8
+Segment 1,Wants advanced / mentoring,300,1094,27.4
+Segment 1,eKYC / digital onboarding,179,1094,16.4
+Segment 2,Basic digital skills,75,446,16.8
+Segment 2,Content not role-relevant,109,446,24.4
+Segment 2,Cyber / fraud awareness,27,446,6.1
+Segment 2,Digital sales / products,44,446,9.9
+Segment 2,Fear of job loss / change,129,446,28.9
+Segment 2,Infrastructure / connectivity,86,446,19.3
+Segment 2,Language barrier,10,446,2.2
+Segment 2,Legacy habits / new UI,122,446,27.4
+Segment 2,Needs hands-on sandbox,88,446,19.7
+Segment 2,No time / workload,121,446,27.1
+Segment 2,Poor communication,132,446,29.6
+Segment 2,Process automation / MIS,120,446,26.9
+Segment 2,Wants advanced / mentoring,13,446,2.9
+Segment 2,eKYC / digital onboarding,36,446,8.1
+Segment 3,Basic digital skills,183,578,31.7
+Segment 3,Content not role-relevant,102,578,17.6
+Segment 3,Cyber / fraud awareness,82,578,14.2
+Segment 3,Digital sales / products,21,578,3.6
+Segment 3,Fear of job loss / change,180,578,31.1
+Segment 3,Infrastructure / connectivity,177,578,30.6
+Segment 3,Language barrier,87,578,15.1
+Segment 3,Legacy habits / new UI,140,578,24.2
+Segment 3,Needs hands-on sandbox,110,578,19
+Segment 3,No time / workload,135,578,23.4
+Segment 3,Poor communication,119,578,20.6
+Segment 3,Process automation / MIS,37,578,6.4
+Segment 3,Wants advanced / mentoring,1,578,0.2
+Segment 3,eKYC / digital onboarding,37,578,6.4
+Segment 4,Basic digital skills,92,302,30.5
+Segment 4,Content not role-relevant,54,302,17.9
+Segment 4,Cyber / fraud awareness,23,302,7.6
+Segment 4,Digital sales / products,12,302,4
+Segment 4,Fear of job loss / change,76,302,25.2
+Segment 4,Infrastructure / connectivity,86,302,28.5
+Segment 4,Language barrier,63,302,20.9
+Segment 4,Legacy habits / new UI,62,302,20.5
+Segment 4,Needs hands-on sandbox,69,302,22.8
+Segment 4,No time / workload,48,302,15.9
+Segment 4,Poor communication,48,302,15.9
+Segment 4,Process automation / MIS,20,302,6.6
+Segment 4,Wants advanced / mentoring,1,302,0.3
+Segment 4,eKYC / digital onboarding,21,302,7

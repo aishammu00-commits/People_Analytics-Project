@@ -1,0 +1,5 @@
+mode,enrolments,completion_rate,avg_post_test,avg_rating,cost_per_learner_hour
+Classroom,3506,92.2,66.3,3.7,560
+E-learning,3960,70.4,64.6,3.56,75
+On-the-job / sandbox,247,91.5,71,3.94,410
+Virtual instructor-led,2864,79.6,65.7,3.69,307
